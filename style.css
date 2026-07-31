@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(180deg, #F8F7F3 0%, #F2EFE8 100%);
+    color: #2F2F2F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3.5rem;
+    font-weight: 500;
+    color: #3F4735;
+    margin-bottom: 20px;
+}
+
+.photo {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+    min-height: 55px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    padding: 14px 22px;
+    border-radius: 14px;
+    font-size: 16px;
+    transition: .25s;
+}
+
+#yesBtn {
+    background: #6B7A52;
+    color: white;
+}
+
+#yesBtn {
+    background: #6B7A52;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+#noBtn {
+    background: #ECE9E2;
+    color: #333;
+    border-radius: 50px;
+    padding: 15px 28px;
+}
+
+#calendarSection,
+#successMessage {
+    background: white;
+    max-width: 500px;
+    width: 100%;
+    margin-top: 25px;
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(0,0,0,.08);
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    margin: 15px 0 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #D6D6D6;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+#confirmBtn {
+    width: 100%;
+    background: #6B7A52;
+    color: white;
+    margin-top: 10px;
+}
+
+#confirmBtn:hover {
+    background: #556241;
+}
+
+@media (max-width: 600px) {
+
+    .buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}

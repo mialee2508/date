@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Me llevas?</title>
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>¿Me llevas?</h1>
+
+        <img src="lugar.jpg" alt="Lugar" class="photo">
+
+        <div class="buttons">
+
+            <button id="noBtn">
+                NO
+            </button>
+
+            <button id="yesBtn">
+                sí amor, lo que tú digas ♡ 
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Se oculta al inicio -->
+    <div id="calendarSection" class="hidden">
+
+        <h2>si pero cuando?</h2>
+
+        <p>escoge una fecha</p>
+
+        <input type="date" id="date">
+
+        <p>escoge una hora</p>
+
+        <input type="time" id="time">
+
+        <button id="confirmBtn">
+            confirmar
+        </button>
+
+    </div>
+
+    <div id="successMessage" class="hidden">
+
+        <h2>ya quedó :*</h2>
+
+        <p id="appointment"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
